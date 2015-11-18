@@ -1,10 +1,3 @@
-# Example Plugin for GLPI
-
-## Introduction
-
-This plugin aims to introduce how to interact with glpi HOOKS.  
-Most of implemented features are for example and do nothing.  
- 
 ## Why and when to make a plugin? It is necessary to make a plugin when:
 
 * We want to manage inventory items or more additional fields on existing objects.
