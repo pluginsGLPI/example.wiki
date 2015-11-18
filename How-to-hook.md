@@ -1,4 +1,4 @@
-The use of these functions are defined in advance setup.php : [How to setup](wiki/How-to-setup)
+The use of these functions are defined in advance setup.php : [How to setup](How-to-setup)
 
 # Install / uninstall a plugin
 
