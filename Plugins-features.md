@@ -1,8 +1,8 @@
-# Additional functionality can be added to GLPI :
+# Additional features who can be added :
 
 * below are some examples of customizing existing GLPI elements :
   - [geninventorynumber](http://plugins.glpi-project.org/#/plugin/geninventorynumber) : automatically generate inventory numbers
-  - [additionalalerts](http://plugins.glpi-project.org/#/plugin/additionalalerts) : additional alerts for core GLPI functionality
+  - [additionalalerts](http://plugins.glpi-project.org/#/plugin/additionalalerts) : additional alerts for core GLPI feature
   - [reports](http://plugins.glpi-project.org/#/plugin/reports) : additional reports
 
 * below are examples of adding new inventory items :
@@ -26,7 +26,9 @@ GLPI provides hooks or callbacks in order to :
 
 A plugin can create specific rights, which is in addition to the standard GLPI rights
 
-# Interaction with other objects Plugins can interact with :
+# Interaction with other objects 
+
+Plugins can interact with :
 
 * core GLPI actions or objects using standard functions :
 - history : archival management / history display
