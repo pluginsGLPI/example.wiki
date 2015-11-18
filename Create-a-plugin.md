@@ -16,9 +16,9 @@
 
 Filenames should be written in lower case.
 
-* "setup.php" file, see [How to setup](wiki/How-to-setup)
+* "setup.php" file, see [How to setup](How-to-setup)
 
-* "hook.php" file, see [How to hook](wiki/How-to-hook)
+* "hook.php" file, see [How to hook](How-to-hook)
 
 * "locales" directory : contains langs files
 
