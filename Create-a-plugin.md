@@ -9,8 +9,8 @@
 
 ## Table Names 
 
-* Your table names must follow the rule : glpi_plugin_<plugin_name>_XXXX
-* If you are using dropdown tables (list of values) they must follow the rule : glpi_plugin_<plugin_name>_XXXXdropdowns
+* Your table names must follow the rule : glpi_plugin_\<plugin_name\>_XXXX
+* If you are using dropdown tables (list of values) they must follow the rule : glpi_plugin_\<plugin_name\>_XXXXdropdowns
 
 ## Directory Structure
 
@@ -32,22 +32,22 @@ Filenames should be written in lower case.
 
 * "inc" directory : contains classes and functions
 
-  - Files containing functions should follow the rule: <name>.function.php
-  - Files containing classes should follow the rule : <name>.class.php
+  - Files containing functions should follow the rule: \<name\>.function.php
+  - Files containing classes should follow the rule : \<name\>.class.php
 
 * "front" directory : contains forms
 
   Filenames should follow the following rules :
-  - for forms that create/edit an object : <object>.form.php
-  - for forms that display an object : <object>.php
+  - for forms that create/edit an object : \<object\>.form.php
+  - for forms that display an object : \<object\>.php
 
 * "pics" directory : contains images
 * "ajax" directory : contains everything necessary for AJAX functionality
 
 ## Class and Function names
 
-* Classes should follow the CamelCase pattern : class Plugin<Plugin_name>Xxxx (example : PluginExampleDisplay)
-* The functions out of the classes should follow the under_scores pattern: function plugin_<plugin_name>_<function> (example : plugin_example_getType())
+* Classes should follow the CamelCase pattern : class Plugin\<Plugin_name\>Xxxx (example : PluginExampleDisplay)
+* The functions out of the classes should follow the under_scores pattern: function plugin_\<plugin_name\>_<function> (example : plugin_example_getType())
 
 ## Look and feel of the plugin
 
