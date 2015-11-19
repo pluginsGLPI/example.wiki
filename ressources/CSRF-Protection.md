@@ -63,5 +63,5 @@ Ex :
 IMPORTANT: It's essential to add this hook in you plugin setup even if the plugin has no form. 
 If not, the plugin is considered incompatible..
 
-**En 0.83.3**: when only one plugin is not compliant, the full protection of all GLPI (core and plugins) is disabled.
+**En 0.83.3**: when only one plugin is not compliant, the full protection of all GLPI (core and plugins) is disabled.  
 **En 0.84** : en discussion
