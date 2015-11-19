@@ -16,7 +16,7 @@
 
 * [Reserved ranges of Item type for plugins]
 * [Hooks provided by plugins]
-* [CSRF Protection]
+* [CSRF Protection](ressources/CSRF-Protection)
 
 ## Migrations : 
 
