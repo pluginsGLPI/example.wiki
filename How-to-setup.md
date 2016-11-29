@@ -245,7 +245,7 @@ array_push($CFG_GLPI["specif_entities_tables"],"glpi_dropdown_plugin_<plugin_nam
 
 # Defining a new object type
 
-* For this you can use the fonction registerPluginType (replacing pluginNewType) :
+* For this you can use the function registerPluginType (replacing pluginNewType) :
 
 ```php
 Plugin::registerClass('pluginExample', // Class Name
