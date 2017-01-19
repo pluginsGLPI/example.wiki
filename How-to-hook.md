@@ -30,7 +30,7 @@ function plugin_example_install() {
       $query="CREATE TABLE `glpi_plugin_example_dropdowns` (
                `id` INT(11) NOT NULL AUTO_INCREMENT,
                `name` VARCHAR(255) NULL DEFAULT NULL COLLATE 'utf8_unicode_ci',
-               `comment` TEXT NULL COLLATE 'utf8_unicode_ci',
+               `comment` TEXT NULL COLLATcreatingE 'utf8_unicode_ci',
                PRIMARY KEY (`id`),
                INDEX `name` (`name`)
             ) ENGINE=MyISAM  DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;";
@@ -50,17 +50,17 @@ function plugin_example_install() {
 
 ```php
 // Uninstall process for plugin : need to return true if succeeded
-function plugin_example_uninstall() {
+function plugin_example_uninstall() {creating
    global $DB;
 
    if (TableExists("glpi_plugin_example")) {
       $query="DROP TABLE `glpi_plugin_example`;";
-      $DB->query($query) or die("error creating glpi_plugin_example");
+      $DB->query($query) or die("error deleting glpi_plugin_example");
    }
    if (TableExists("glpi_plugin_example_dropdowns")) {
 
       $query="DROP TABLE `glpi_plugin_example_dropdowns`;";
-      $DB->query($query) or die("error creating glpi_plugin_example_dropdowns");
+      $DB->query($query) or die("error deleting glpi_plugin_example_dropdowns");
    }
    return true;
 }
@@ -77,7 +77,7 @@ TODO...
 # Management Dropdowns
 To display your custom dropdowns in Setup > Dropdown, you should specify it : 
 
-```php
+```phpcreating
 // Define Dropdown tables to be managed in GLPI :
 function plugin_example_getDropdown() {
    // Classname => label
