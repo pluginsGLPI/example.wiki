@@ -1,3 +1,7 @@
+#OUTDATED
+This Wiki is outdated. Please see:
+http://glpi-developer-documentation.rtfd.io/en/master/plugins/index.html
+
 ## Why and when to make a plugin? It is necessary to make a plugin when:
 
 * We want to manage inventory items or more additional fields on existing objects.
