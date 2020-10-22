@@ -46,7 +46,7 @@ Filenames should be written in lower case.
 
 ## Class and Function names
 
-* Classes should follow the CamelCase pattern : class Plugin\<Plugin_name\>Xxxx (example : PluginExampleDisplay)
+* Classes should follow the Pascal Case pattern : class Plugin\<Plugin_name\>Xxxx (example : PluginExampleDisplay)
 * The functions out of the classes should follow the under_scores pattern: function plugin_\<plugin_name\>_<function> (example : plugin_example_getType())
 
 ## Look and feel of the plugin
